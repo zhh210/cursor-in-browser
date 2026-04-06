@@ -1,7 +1,7 @@
 #!/usr/bin/with-contenv bash
 
 # default file copies first run
-[[ ! -f /config/.config/openbox/menu.xml ]] && \
-    mkdir -p /config/.config/openbox && \
-    cp /defaults/menu.xml /config/.config/openbox/menu.xml && \
-    chown -R abc:abc /config/.config
+[[ ! -f /home/$CUSTOM_USER/.config/openbox/menu.xml ]] && \
+    mkdir -p /home/$CUSTOM_USER/.config/openbox && \
+    cp /defaults/menu.xml /home/$CUSTOM_USER/.config/openbox/menu.xml && \
+    chown -R $CUSTOM_USER:$CUSTOM_USER /home/$CUSTOM_USER/.config

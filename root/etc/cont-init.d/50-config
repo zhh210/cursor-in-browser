@@ -8,9 +8,9 @@ else
 fi
 
 
-if [ ! -d /cursor ]; then
+if [ ! -d /home/$CUSTOM_USER/workspace ]; then
     echo "**** Creating cursor folder. ****"
-    mkdir -p /cursor;
+    mkdir -p /home/$CUSTOM_USER/workspace;
 fi
 
 echo "********************************"
@@ -37,7 +37,9 @@ echo "****  End Date Information  ****"
 echo "********************************"
 
 # permissions
+chown abc:abc /home/$CUSTOM_USER
 chown -R abc:abc \
-    /config \
-    /cursor \
+    /home/$CUSTOM_USER/.config \
+    /home/$CUSTOM_USER/.local \
+    /home/$CUSTOM_USER/workspace \
     /root
